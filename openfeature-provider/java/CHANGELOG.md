@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.1 (Unreleased)
+
+### Bug Fixes
+
+* Exclude incorrectly named gRPC native libraries from the shaded jar so applications can load their own BoringSSL and epoll libraries. This packaging-only backport preserves the 0.22.0 API and dependencies.
+
 ## [0.22.0](https://github.com/spotify/confidence-resolver/compare/openfeature-provider-java-v0.21.0...openfeature-provider-java-v0.22.0) (2026-09-08)
 
 
